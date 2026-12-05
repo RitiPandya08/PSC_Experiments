@@ -1,3 +1,7 @@
+/*
+Name : Riti Pandya
+Roll no. : IT086
+*/
 #include <stdio.h>
 struct student
 {
